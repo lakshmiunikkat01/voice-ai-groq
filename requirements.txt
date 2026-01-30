@@ -1,0 +1,7 @@
+streamlit
+openai-whisper
+groq
+pyttsx3
+sounddevice
+scipy
+torch
